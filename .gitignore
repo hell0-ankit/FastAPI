@@ -1,5 +1,7 @@
 #virtual environment
 venv/
+myenv/
+env/
 
 # Python cache files
 __pycache__/
